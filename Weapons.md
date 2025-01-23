@@ -1,3 +1,3 @@
-**# Primary Weapons:**
-**## Melee Weapons:**
-**### Utility Items:**
+# **Primary Weapons:**
+## **Melee Weapons:**
+### **Utility Items:**
