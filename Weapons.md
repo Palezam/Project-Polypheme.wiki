@@ -1,3 +1,3 @@
 # **Primary Weapons:**
-## **Melee Weapons:**
-### **Utility Items:**
+# **Melee Weapons:**
+# **Utility Items:**
